@@ -1,0 +1,14 @@
+[
+	{
+		"ip": "127.0.0.1",
+		"port": 7777, 
+		"action": "",
+		"action2": "",
+		"action3": "",
+		"action4": "",
+		"color": "#ffFFB800",
+		"name": "IRAN RP",
+		"new_server": false,
+		"test_server": false
+	}
+]
